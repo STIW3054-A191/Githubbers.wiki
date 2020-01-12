@@ -48,6 +48,9 @@ In ```MavenOrigin.java``` we check if maven is installed or not in the machine. 
 In ```MavenCompile.java``` class, here all compiling phase is executed. All repositories that have been cloned are compile. If any error it will display ```Build Failure !``` and a log is produced. If it is successful compile it will prompt```Build Success !```.
 
 ## Run Repository
+Classes involved: ```JarCallable.java, JarDirectory.java, JarReadOutput.java & JarRun.java```
+
+In this phase we run jar file that we build using maven in previous phase. The reason we use jar is to help us easily run project that have been build using different machine. We are using ```Callable``` feature to help us easily run multiple program. In ```JarDirectory.java```class, we use to find jar file located in ```target``` folder. While in ```JarReadOutput.java, JarRun.java and JarCallable.java``` classes, we executed the jar file and store the output in desired folder. 
 
 ## CKJM Performance Analysis
 
