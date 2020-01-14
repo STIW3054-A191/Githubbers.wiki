@@ -52,6 +52,23 @@ Classes involved: ```JarCallable.java, JarDirectory.java, JarReadOutput.java & J
 
 In this phase we run jar file that we build using maven in previous phase. The reason we use jar is to help us easily run project that have been build using different machine. We are using ```Callable``` feature to help us easily run multiple program. In ```JarDirectory.java```class, we use to find jar file located in ```target``` folder. While in ```JarReadOutput.java, JarRun.java and JarCallable.java``` classes, we executed the jar file and store the output in desired folder. 
 
-## CKJM Performance Analysis
+## CKJM Performance Analysis  
+Classes involved: ```ClassCkjmjava, TestRunCkjm.java & TestCkjm.java```
+
+In this phase we test all jar files using CKJM. CKJM to test all clone repository have class or not then calculates for each class following metrics and display the output. The following class name that test is   
+-**WMC**(Weighted method per class)  
+-**DIT**(Dept of inheritance tree)  
+-**NOC**(Number of children)  
+-**CBO**(Coupling between object classes)  
+-**RFC**(Response for a class)  
+-**LCOM**(Lack of cohesion in method)  
+All the following class need to test to know how many class name have in every repository.  
+
+```ClassCkjm.java``` class function is to link or get the path repository folder. 
+
+```TestRunCkjm.java``` function is to know every repository have class or not . If no class detected in repository it will display “No class file detected”.
+This class link with ```LogOutput.java``` and ```OutputResult.java``` to get the output.
+
+```TestCkjm.java``` function is to calculate and display how many in every class name **WMC**, **DIT**, **NOC**, **CBO**, **RFC** and **LCOM**.
 
 ## Generate Excel and PDF 
