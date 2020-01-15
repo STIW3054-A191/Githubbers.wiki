@@ -72,3 +72,6 @@ This class link with ```LogOutput.java``` and ```OutputResult.java``` to get the
 ```TestCkjm.java``` function is to calculate and display how many in every class name **WMC**, **DIT**, **NOC**, **CBO**, **RFC** and **LCOM**.
 
 ## Generate Excel and PDF 
+Classes involve: ```ExcelData.java,GetListStudents.java, ExcelOutput.java, createBarChart.java, CkjmToExcel.java & CreateExcel.java ```
+
+In this```ExcelData.java ```class helps to set the file, sheet name and header in the excel file. Then, ```GetListStudents.java``` class helps to create excel. Next, ```CkjmToExcel.java```class gathers data from ```ExcelData.java```class and transfer the information to ```ExcelOuput.java```class. After that, ```ExcelOutput.java```class gather data from ```ExcelData.java```class to produce excel file. Then, ```createBarChart.java```class will produce a bar chart from the data in the excel file. Finally, ```CreateExcel.java```class will create excel file based on data from ```ExcelData.java```class.
